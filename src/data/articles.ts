@@ -69,7 +69,7 @@ export const ARTICLES: ArticleMeta[] = [
     categoryId: 'pvc_marble',
     slug: 'wall-cladding-cost-syria',
     published: '2026-11-14',
-    updated: '2026-11-14',
+    updated: '2026-12-01',
     kind: 'topic',
     ranges: ['pvc_marble', 'ps_wood', 'spc_wall', 'spc_flooring'],
     calculator: true,
