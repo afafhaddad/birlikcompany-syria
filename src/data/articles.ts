@@ -80,7 +80,7 @@ export const ARTICLES: ArticleMeta[] = [
     categoryId: 'pvc_marble',
     slug: 'marble-alternative-vs-ceramic-tiles',
     published: '2026-11-14',
-    updated: '2026-11-14',
+    updated: '2026-12-08',
     kind: 'topic',
     ranges: ['pvc_marble', 'spc_wall'],
   },
