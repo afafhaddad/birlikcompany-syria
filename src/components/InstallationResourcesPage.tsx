@@ -14,6 +14,7 @@ import { UI, whatsappLink } from '../site';
 
 const TEXT = {
   ar: {
+    h1: 'طريقة تركيب بديل الخشب والرخام والباركيه خطوة بخطوة',
     sub: 'فيديو قصير وخطوات واضحة لكل فئة — اختر المنتج لتشاهد طريقة تركيبه، ثم انتقل مباشرة إلى موديلاته.',
     watch: 'شاهد فيديو التركيب',
     method: 'طريقة التثبيت',
@@ -28,6 +29,7 @@ const TEXT = {
     waMsg: 'مرحباً شركة بيرليك، أحتاج استشارة حول تركيب منتجاتكم.',
   },
   en: {
+    h1: '',
     sub: 'A short video and clear steps for every range — pick a product to see how it is installed, then jump straight to its models.',
     watch: 'Watch the installation video',
     method: 'Fixing method',
@@ -42,6 +44,7 @@ const TEXT = {
     waMsg: 'Hello Birlik Company, I need advice about installing your products.',
   },
   tr: {
+    h1: '',
     sub: 'Her ürün grubu için kısa bir video ve net adımlar — montajını görmek için ürünü seçin, ardından modellerine geçin.',
     watch: 'Montaj videosunu izleyin',
     method: 'Sabitleme yöntemi',
@@ -225,7 +228,7 @@ export const InstallationResourcesPage: React.FC<{ currentLang: Language }> = ({
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-6 pb-8 md:pb-12">
           <Breadcrumbs dark currentLang={currentLang} items={[{ label: UI.installationLong[currentLang] }]} />
           <div className="mt-6">
-            <SectionHeading as="h1" dark eyebrow={`${INSTALLATION_GUIDES.length} ${currentLang === 'ar' ? 'فيديوهات' : currentLang === 'tr' ? 'video' : 'videos'}`} title={UI.installationLong[currentLang]} sub={t.sub} />
+            <SectionHeading as="h1" dark eyebrow={`${INSTALLATION_GUIDES.length} ${currentLang === 'ar' ? 'فيديوهات' : currentLang === 'tr' ? 'video' : 'videos'}`} title={t.h1 || UI.installationLong[currentLang]} sub={t.sub} />
           </div>
         </div>
       </section>

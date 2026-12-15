@@ -253,12 +253,12 @@ export function getSeo(route: Route): SeoData {
     return {
       ...base,
       title: {
-        ar: 'طريقة تركيب بديل الخشب والرخام والباركيه — فيديوهات ودليل | شركة بيرليك',
+        ar: 'طريقة تركيب بديل الخشب والرخام على الحائط خطوة بخطوة بالفيديو | شركة بيرليك',
         en: 'How to Install PS, PVC & SPC Panels — Videos & Guide | Birlik Company Syria',
         tr: 'PS, PVC ve SPC Panel Montajı — Videolar ve Rehber | Birlik Şirketi',
       }[lang],
       description: {
-        ar: 'فيديوهات وخطوات تركيب ألواح بديل الخشب، بديل الرخام، بديل الشيبورد الحجري، بديل الباركيه، القُضبان والنعلات من شركة بيرليك في اللاذقية.',
+        ar: 'طريقة تركيب ولصق بديل الخشب وبديل الرخام على الحائط خطوة بخطوة بالفيديو: الأدوات، نوع اللاصق ونصيحة المهندس، وتركيب بديل الباركيه بنظام كليك بلا غراء. عندك سؤال عن التركيب أو الكمية؟ راسلنا عالواتساب.',
         en: 'Step-by-step videos and guides for installing PS wall panels, PVC marble, SPC wall panels, SPC flooring, slats and baseboards from Birlik Company Syria.',
         tr: 'Birlik Şirketi PS, PVC, SPC panel, zemin, çıta ve süpürgelik montaj videoları ve adım adım rehber.',
       }[lang],
