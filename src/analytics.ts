@@ -118,7 +118,9 @@ function onClick(e: MouseEvent) {
         ? 'bottom_bar'
         : a.id === 'whatsapp-product-inquiry-btn'
           ? 'product_page'
-          : a.closest('header, [role="dialog"]')
+          : a.dataset.placement
+            ? a.dataset.placement
+            : a.closest('header, [role="dialog"]')
             ? 'header_menu'
             : href.includes('wa.me/?')
               ? 'share_catalogue'
