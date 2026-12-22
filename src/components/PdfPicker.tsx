@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
-import { Download, MessageSquare, RotateCcw } from 'lucide-react';
+import { Download, MessageCircle, MessageSquare, RotateCcw } from 'lucide-react';
 import { Language, ProductCategory } from '../types';
 import { CATEGORY_CARDS } from '../data/categoryCards';
 import { CATEGORIES_DATA, PRODUCT_MODELS, isModelInCategory } from '../data/products';
 import { useMedia } from '../context/MediaContext';
 import { SITE_ORIGIN } from '../routing';
+import { whatsappLink } from '../site';
 import { cataloguePdfPath } from './CatalogueDownload';
 import { optimizeImage } from '../utils/optimizeImage';
 
@@ -20,6 +21,8 @@ const TEXT = {
     reset: 'العودة للكتالوج الكامل',
     share: 'مشاركة على واتساب',
     shareMsg: (n: string) => `كتالوج ${n} — شركة بيرليك، اللاذقية:`,
+    ask: 'اسألنا عن السعر عالواتساب',
+    askMsg: (n: string) => `مرحباً شركة بيرليك، شفت كتالوج ${n} وبدي أسأل عن السعر.`,
     fullName: 'شركة بيرليك',
     models: (n: number) => `${n} موديل`,
     label: 'كتالوج',
@@ -35,6 +38,8 @@ const TEXT = {
     reset: 'Back to the full catalogue',
     share: 'Share on WhatsApp',
     shareMsg: (n: string) => `${n} catalogue — Birlik Company, Lattakia:`,
+    ask: 'Ask us for the price on WhatsApp',
+    askMsg: (n: string) => `Hello Birlik Company, I saw the ${n} catalogue and would like to ask about the price.`,
     fullName: 'Birlik Company',
     models: (n: number) => `${n} models`,
     label: 'Catalogue',
@@ -50,6 +55,8 @@ const TEXT = {
     reset: 'Tüm kataloğa dön',
     share: "WhatsApp'ta paylaş",
     shareMsg: (n: string) => `${n} kataloğu — Birlik Şirketi, Lazkiye:`,
+    ask: "Fiyatı WhatsApp'tan sorun",
+    askMsg: (n: string) => `Merhaba Birlik Şirketi, ${n} kataloğunu gördüm ve fiyat sormak istiyorum.`,
     fullName: 'Birlik Şirketi',
     models: (n: number) => `${n} model`,
     label: 'Katalog',
@@ -102,6 +109,7 @@ export const PdfPicker: React.FC<{ currentLang: Language }> = ({ currentLang }) 
   const name = pick ? CATEGORY_CARDS.find((c) => c.id === pick)!.name[currentLang] : t.fullName;
   const href = pick ? cataloguePdfPath(currentLang, pick) : cataloguePdfPath(currentLang);
   const share = `https://wa.me/?text=${encodeURIComponent(`${t.shareMsg(name)} ${SITE_ORIGIN}${href}`)}`;
+  const ask = whatsappLink(t.askMsg(name));
   const n = CATEGORY_CARDS.length;
 
   return (
@@ -113,7 +121,7 @@ export const PdfPicker: React.FC<{ currentLang: Language }> = ({ currentLang }) 
             {t.head} <span className="accent-word">{t.accent}</span>
           </h2>
           <p className="mt-5 text-base sm:text-lg leading-relaxed text-white/65">{t.sub}</p>
-          <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4">
             <a
               href={href}
               download
@@ -121,6 +129,16 @@ export const PdfPicker: React.FC<{ currentLang: Language }> = ({ currentLang }) 
             >
               {pick ? t.one(name) : t.full}
               <Download className="w-5 h-5 transition-transform group-hover:translate-y-0.5" />
+            </a>
+            <a
+              href={ask}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-placement="catalogue"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-wa hover:bg-wa-deep text-white font-bold text-sm transition-colors"
+            >
+              <MessageCircle className="w-4 h-4" />
+              {t.ask}
             </a>
             <a href={share} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 text-sm font-bold text-white/70 hover:text-white">
               <MessageSquare className="w-4 h-4 text-[#7CE0A3]" />
