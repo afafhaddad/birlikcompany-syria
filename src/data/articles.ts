@@ -121,6 +121,17 @@ export const ARTICLES: ArticleMeta[] = [
     kind: 'topic',
     ranges: ['pvc_marble', 'spc_wall', 'spc_flooring'],
   },
+  {
+    key: 'tv_wall',
+    image: '/uploads/products/marble-alternative-pvc-wall-panel-golden-sheet-1.webp',
+    categoryId: 'ps_wood',
+    slug: 'tv-wall-decor-wood-marble-alternative',
+    published: '2026-12-29',
+    updated: '2026-12-29',
+    kind: 'topic',
+    ranges: ['ps_wood', 'pvc_marble', 'ps_slats', 'ps_baseboards'],
+    calculator: true,
+  },
 ];
 
 export const articleRanges = (meta: ArticleMeta): ProductCategory[] => meta.ranges || [meta.categoryId];

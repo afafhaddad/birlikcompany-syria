@@ -31,6 +31,11 @@ export const ARTICLE_SUMMARIES: Record<'ar' | 'en' | 'tr', Record<string, { titl
       "description": "كيف تجدد حمّامك في سوريا دون تكسير البلاط: تكسية الجدران ببديل الرخام أو SPC فوق البلاط القديم، تغطية الأرضية، المدة والخطوات والأخطاء التي يجب تجنّبها.",
       "label": "تجديد الحمّام بدون تكسير"
     },
+    "tv_wall": {
+      "title": "ديكور جدار التلفزيون ببديل الخشب والرخام: أفكار ومقاسات وطريقة التنفيذ",
+      "description": "أفكار لخلفية تلفزيون مودرن في الصالون: بديل الخشب المضلّع، بديل الرخام اللامع، قضبان PS وإضاءة LED مخفية. كيف تحسب عدد الألواح لجدارك، وكيف تُثبّت التلفزيون والأسلاك بأمان، بلا تكسير ولا غبرة.",
+      "label": "ديكور جدار التلفزيون"
+    },
     "ps_wood": {
       "title": "بديل الخشب (ألواح PS): ما هو، كيف يُصنع، مميزاته وطريقة تركيبه",
       "description": "دليل شامل عن ألواح بديل الخشب PS لتكسية الجدران في سوريا: مم تُصنع، مميزاتها وعيوبها، مقاومتها للماء، أين تُستخدم، وطريقة التركيب خطوة بخطوة."
@@ -87,6 +92,11 @@ export const ARTICLE_SUMMARIES: Record<'ar' | 'en' | 'tr', Record<string, { titl
       "description": "How to renovate your bathroom in Syria without breaking tiles: PVC marble or SPC panels over old tiles, covering the floor, time, steps and the mistakes to avoid.",
       "label": "Bathroom without demolition"
     },
+    "tv_wall": {
+      "title": "TV Wall Design with Wood and Marble Alternative Panels: Ideas, Sizes and Installation",
+      "description": "Modern TV wall ideas for the living room: fluted PS wood panels, glossy PVC marble sheets, PS mouldings and hidden LED lighting. How to count the panels for your wall and mount the TV and cables safely, with no demolition and no dust.",
+      "label": "TV wall design"
+    },
     "ps_wood": {
       "title": "PS Wall Panels (Wood Alternative): What They Are, How They Are Made, Benefits and Installation",
       "description": "A complete guide to PS wood-alternative wall panels in Syria: what they are made of, their advantages, water resistance, where to use them and how to install them step by step."
@@ -142,6 +152,11 @@ export const ARTICLE_SUMMARIES: Record<'ar' | 'en' | 'tr', Record<string, { titl
       "title": "Kırmadan Banyo Yenileme: Adımlar, Malzemeler ve Süre",
       "description": "Suriye’de banyonuzu fayans kırmadan nasıl yenilersiniz: eski fayans üzerine PVC mermer veya SPC panel, zemini kaplama, süre, adımlar ve kaçınılması gereken hatalar.",
       "label": "Kırmadan banyo yenileme"
+    },
+    "tv_wall": {
+      "title": "Ahşap ve Mermer Görünümlü Panellerle TV Duvarı Dekorasyonu: Fikirler, Ölçüler ve Montaj",
+      "description": "Salon için modern TV duvarı fikirleri: oluklu PS ahşap görünümlü paneller, parlak PVC mermer görünümlü levhalar, PS çıtalar ve gizli LED aydınlatma. Duvarınız için panel sayısını hesaplama, TV ve kabloları güvenle monte etme; kırım yok, toz yok.",
+      "label": "TV duvarı dekorasyonu"
     },
     "ps_wood": {
       "title": "PS Duvar Panelleri (Ahşap Alternatifi): Nedir, Nasıl Üretilir, Avantajları ve Montajı",
