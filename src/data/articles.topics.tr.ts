@@ -363,4 +363,69 @@ export const TOPICS_TR: Record<string, ArticleContent> = {
       ],
     },
   },
+
+  tv_wall: {
+    label: 'TV duvarı dekorasyonu',
+    title: 'Ahşap ve Mermer Görünümlü Panellerle TV Duvarı Dekorasyonu: Fikirler, Ölçüler ve Montaj',
+    description:
+      'Salon için modern TV duvarı fikirleri: oluklu PS ahşap görünümlü paneller, parlak PVC mermer görünümlü levhalar, PS çıtalar ve gizli LED aydınlatma. Duvarınız için panel sayısını hesaplama, TV ve kabloları güvenle monte etme; kırım yok, toz yok.',
+    lead: 'TV duvarı, salona girince ilk göze çarpan yerdir; bu yüzden evin vurgu duvarı olmayı hak eder. Bugün onu yaklaşık bir günde, boyanın üzerine hatta çatlak bir duvarın üzerine, haftalarca alçıpan işi olmadan ahşap ya da mermer görünümlü şık bir fona dönüştürebilirsiniz. İşte fikirler, malzemeler, ölçüler ve başlamadan önce planlanması gerekenler.',
+    sections: [
+      {
+        id: 'what',
+        heading: 'Suriye’deki evlere uygun TV duvarı fikirleri',
+        paragraphs: [
+          'En çok istenen fikir, sıcak tonlu oluklu ahşap görünümlü panellerle kaplanmış tam bir duvardır: ışıkla değişen derinlik ve gölgeler verir, duvar kusurlarını gizler. Geniş salonlarda ya da otel havası için TV arkasındaki parlak mermer görünümlü levha ışığı yansıtır ve odayı daha geniş gösterir.',
+          'İkisini birleştirmek de mümkündür: ekranın arkasında ortada mermer görünümlü levha, iki yanda ahşap görünümlü paneller ya da PS çıtalarla klasik çerçeveler yapılmış boyalı bir duvar. Basit kural: odada tek bir vurgu duvarı, diğer duvarlar sakin bir renkte.',
+        ],
+      },
+      {
+        id: 'materials',
+        heading: 'TV duvarı için hangi malzeme?',
+        paragraphs: ['Her malzeme farklı bir tarz verir ve hepsi suya ve neme dayanıklıdır:'],
+        bullets: [
+          'PS ahşap görünümlü panel: 12–16 cm genişlik, 290 cm uzunluk, 9–14.8 mm kalınlık; oluklu 3D ahşap görünümlü yüzey. Sıcak bir etki verir, salon ve oturma odası için idealdir.',
+          'PVC mermer görünümlü levha: 122 × 240 cm büyük levha, 2.5 mm kalınlık, UV korumalı parlak yüzey; az birleşim yeriyle kesintisiz mermer görünümlü bir fon.',
+          'PS çıtalar: 1.5, 2.5, 4 ve 4.8 cm genişlik, 240 cm uzunluk; ekran çevresinde çerçeve ve bölmeler ya da panel kenarlarını bitirmek için.',
+          'PS LED korniş ve LED süpürgelik: duvarın üstünde veya altında gizli aydınlatma; akşamları duvara ayrı bir etki verir.',
+        ],
+      },
+      {
+        id: 'size',
+        heading: 'Bir TV duvarına kaç panel gerekir?',
+        paragraphs: [
+          'Duvar genişliğini santimetre olarak ölçün ve panel genişliğine bölün. Örnek: 350 cm genişliğinde bir duvar, 16 cm’lik ahşap görünümlü panelle 350 ÷ 16 ≈ 22 panel gerektirir; 290 cm uzunluk birçok duvarın yerden tavana yüksekliğini birleşim olmadan karşılar. Kesim için bir iki yedek panel ekleyin.',
+          'Mermer görünümlü levhayla aynı 350 cm duvar, 240 cm’ye kadar yükseklik için 350 ÷ 122 ≈ 3 levha gerektirir. Sadece ekranın arkasını kaplayacaksanız yalnızca o bölümü ölçün. Sitemizdeki miktar hesaplayıcısını kullanın ya da duvar ölçünüzü WhatsApp’tan gönderin, birlikte hesaplayalım.',
+        ],
+      },
+      {
+        id: 'light',
+        heading: 'Gizli aydınlatma: akşamları farkı yaratan detay',
+        paragraphs: [
+          'Üstteki bir kornişe gizlenmiş LED şerit, ışığı ahşap görünümlü panellerin oluklarına düşürerek derinliklerini ortaya çıkarır; alttaki LED süpürgelik ise duvarı havada duruyormuş gibi gösterir. TV arkasındaki bu yumuşak ışık, gece izlerken gözü de yormaz.',
+          'Ahşap görünümle sıcak ışık, açık renkli mermer görünümle doğal beyaz ışık seçin. Anahtarın yerini ve kabloları montajdan önce planlayın, sonra değil.',
+        ],
+      },
+      {
+        id: 'tips',
+        heading: 'Montajdan önce: TV, kablolar ve duvar',
+        paragraphs: [
+          'Başlamadan önce ekran yüksekliğini, askı aparatının yerini, prizleri ve internet çıkışını belirleyin; hiçbir kablo görünmesin diye kabloları panellerin arkasından bir boru ya da kanal içinde geçirin. TV askısı her zaman panelin içinden duvarın kendisine (tuğla veya beton) vidalanır, asla yalnızca panele değil.',
+          'Duvarın kuru olduğundan ve arkasında sızıntı olmadığından emin olun: kaplama sorunu gizler ama çözmez. Panelleri duvara yapışık soba gibi güçlü doğrudan ısı kaynaklarından uzak tutun. Emin değilseniz, satın almadan önce duvarın fotoğrafını WhatsApp’tan bize gönderin.',
+        ],
+      },
+    ],
+    compare: {
+      ours: 'Hazır paneller',
+      other: 'Boyalı alçıpan TV ünitesi',
+      rows: [
+        ['Süre', 'Tek duvar için yaklaşık bir gün', 'Macun ve boyayla birkaç gün'],
+        ['Toz ve dağınıklık', 'Az', 'Kesim, zımpara ve macun'],
+        ['Nem', '%100 su geçirmez', 'Genellikle nemden etkilenir'],
+        ['Desen', 'Hazır ahşap veya mermer görünüm', 'Tek renk boya'],
+        ['Karmaşık raf ve nişler', 'Daha sınırlı', 'Şekilde büyük esneklik'],
+        ['Bakım', 'Nemli bezle silmek', 'Zamanla yeniden boya'],
+      ],
+    },
+  },
 };

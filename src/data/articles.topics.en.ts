@@ -363,4 +363,69 @@ export const TOPICS_EN: Record<string, ArticleContent> = {
       ],
     },
   },
+
+  tv_wall: {
+    label: 'TV wall design',
+    title: 'TV Wall Design with Wood and Marble Alternative Panels: Ideas, Sizes and Installation',
+    description:
+      'Modern TV wall ideas for the living room: fluted PS wood panels, glossy PVC marble sheets, PS mouldings and hidden LED lighting. How to count the panels for your wall and mount the TV and cables safely, with no demolition and no dust.',
+    lead: 'The TV wall is the first thing you see when you walk into the living room, so it deserves to be the feature wall of the home. Today you can turn it into a rich wood-look or marble-look backdrop in about a day, over paint or even over a cracked wall, without weeks of drywall work. Here are the ideas, materials, sizes and what to plan before you start.',
+    sections: [
+      {
+        id: 'what',
+        heading: 'TV wall ideas that suit a Syrian home',
+        paragraphs: [
+          'The most requested idea is a full wall of fluted wood-look panels in a warm tone: it adds depth and shadows that change with the light, and it hides wall defects. For large living rooms or a hotel feel, a glossy marble-look sheet behind the TV reflects light and makes the room look bigger.',
+          'You can also combine them: a marble-look sheet in the middle behind the screen and wood-look panels on both sides, or a painted wall with classic frames made from PS mouldings. The simple rule: one feature wall per room, the other walls in a calm colour.',
+        ],
+      },
+      {
+        id: 'materials',
+        heading: 'Which material for the TV wall?',
+        paragraphs: ['Each material gives a different style, and all of them are waterproof and moisture resistant:'],
+        bullets: [
+          'PS wood-look panels: 12 to 16 cm wide, 290 cm long, 9 to 14.8 mm thick, with a fluted 3D wood-look surface. Warm and ideal for living and sitting rooms.',
+          'PVC marble-look sheets: a large 122 × 240 cm sheet, 2.5 mm thick, with a glossy UV-protected surface for a continuous marble-look backdrop with few joints.',
+          'PS mouldings: 1.5, 2.5, 4 and 4.8 cm wide and 240 cm long, for frames and divisions around the screen or to finish panel edges.',
+          'PS LED cornice and LED baseboard: hidden lighting at the top or bottom of the wall that gives it presence in the evening.',
+        ],
+      },
+      {
+        id: 'size',
+        heading: 'How many panels does a TV wall need?',
+        paragraphs: [
+          'Measure the wall width in centimetres and divide it by the panel width. Example: a 350 cm wall with a 16 cm wood-look panel needs 350 ÷ 16 ≈ 22 panels, and the 290 cm length covers the floor-to-ceiling height of many walls without joints. Add one or two spare panels for cutting.',
+          'With marble-look sheets, the same 350 cm wall needs 350 ÷ 122 ≈ 3 sheets for a height of up to 240 cm. If you only clad the part behind the screen, measure that part alone. Use the quantity calculator on our site, or send us your wall size on WhatsApp and we will work it out with you.',
+        ],
+      },
+      {
+        id: 'light',
+        heading: 'Hidden lighting: what makes the difference in the evening',
+        paragraphs: [
+          'An LED strip hidden in a cornice at the top washes light over the flutes of the wood-look panels and brings out their depth, and an LED baseboard at the bottom makes the wall look like it floats. This soft light behind the TV is also easier on the eyes when watching at night.',
+          'Choose warm light with wood looks and natural white with light marble looks. Plan the switch and the wiring before installation, not after.',
+        ],
+      },
+      {
+        id: 'tips',
+        heading: 'Before installation: the TV, the cables and the wall',
+        paragraphs: [
+          'Decide the screen height, the bracket position, the sockets and the internet outlet before you start, and run the cables in a conduit or channel behind the panels so no wire shows. The TV bracket is always screwed into the wall itself (block or concrete) through the panel, never onto the panel alone.',
+          'Make sure the wall is dry with no leak behind it: cladding hides the problem but does not fix it. Keep the panels away from strong direct heat such as a heater right against the wall. If you are not sure, send us a photo of the wall on WhatsApp before you buy.',
+        ],
+      },
+    ],
+    compare: {
+      ours: 'Ready-made panels',
+      other: 'Painted drywall (gypsum board) unit',
+      rows: [
+        ['Time', 'About a day for one wall', 'Several days with filler and paint'],
+        ['Dust and mess', 'Little', 'Cutting, sanding and filler'],
+        ['Moisture', '100% waterproof', 'Usually affected by moisture'],
+        ['Pattern', 'Ready wood or marble look', 'Single paint colour'],
+        ['Complex shelves and niches', 'More limited', 'Very flexible shapes'],
+        ['Maintenance', 'Wipe with a damp cloth', 'Repainting over time'],
+      ],
+    },
+  },
 };
